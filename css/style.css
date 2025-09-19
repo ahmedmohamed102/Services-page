@@ -1,0 +1,731 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: cairo;
+    src: url(../fonts/cairo/cairo-font-family-1727493163-0.zip\ -\ Shortcut.download);
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Black\ 900.otf);
+    font-weight: 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ ExtraBold\ 800.otf);
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Bold\ 700.otf);
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat;
+    src: url(../fonts/Montserrat-Arabic\ SemiBold\ 600.otf);
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Medium\ 500.otf);
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Regular\ 400.otf);
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Light\ 300.otf);
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ ExtraLight\ 275.otf);
+    font-weight: 250;
+    font-style: normal;
+}
+@font-face {
+    font-family: Montserrat-Arabic;
+    src: url(../fonts/Montserrat-Arabic\ Thin\ 250.otf);
+    font-weight: 275;
+    font-style: normal;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.background{
+    height: 418px;
+    width: 100%;
+    background-image: url('../imgs/51f05bba9805156a01a78bc13f776db4.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 0, 100% 80%, 50% 100%, 50% 100%, 0 80%, 0 0);
+    transform: scalex(-1);
+    background-position: center;
+    box-shadow:inset(rgba(0, 0, 0, 0.56));
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.56);
+    position: absolute;
+}
+
+.background .container{
+    transform: scalex(-1);
+    color: #fff;
+    margin-top: 100px;
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 51.2px;
+    font-family: Montserrat-Arabic;
+}
+
+.img-nav{
+    width: 100vw;
+    height: 76px;
+    position: relative;
+    top: 0;
+}
+
+
+.contnd{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    top: 224px;
+    background: rgba(247, 247, 247, 0.9686);
+    width: 992px;
+    height: 254px;
+    border: 1px solid rgba(235, 235, 235, 1);
+    border-radius: 20px;
+    padding: 16px;
+    margin: auto;
+}
+
+
+
+.item{
+    height: 222px;
+    border-radius: 20px;
+    padding: 20px 56px;
+    border-radius: 20px;
+    border: 1px 0px 0px 0px;
+    margin: 10px;
+    color: rgb(20, 20, 20);
+    cursor: pointer;
+    border: 1px solid var(--Green-green500, rgba(235, 235, 235, 1));
+    background-color: #fff;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+input[type="radio"]:checked + .item {
+    background-color: rgba(17, 60, 66, 0.9);
+}
+
+input[type="radio"]:checked + .item .info h2{
+    color: white;
+  }
+
+  input[type="radio"]:checked + .item .info p{
+    color: white;
+  }
+
+.item:hover{
+    border: 1px solid var(--Green-green500, #113C42);
+    background: var(--Green-green50, #E7ECEC);
+}
+
+.item:hover .icon{
+    background: #DDE2E2;
+}
+
+.icon{
+    background: rgba(255, 255, 255, 1);
+    border-radius: 50%;
+    border: 1.43px solid rgba(234, 234, 234, 1);
+    margin: auto;
+    gap: 11.43px;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.info{
+    text-align: center;
+    margin-top: 15px;
+    
+}
+
+.info h2{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 25.6px;
+    margin: 10px;
+    font-family: Montserrat-Arabic;
+}
+
+.info p{
+    font-size: 14px;
+    font-family: Montserrat-Arabic;
+    font-weight: 400;
+}
+
+.container{
+    direction: rtl;
+    width: 1232px;
+    height: 746.56px;
+    margin-top: 270px;
+    margin-bottom: 150px;
+}
+
+.container h2{
+    font-weight: 600;
+    font-family: Montserrat-Arabic;
+    font-size: 20px;
+    line-height: 32px;
+    margin-bottom: 40px;
+}
+
+.div1{
+    width: Fixed (1,232px)px;
+    height: Hug (694.56px)px;
+    top: 570px;
+    left: 104px;
+    padding: 20px 0px 0px 0px;
+    gap: 20px;
+    border: 1px solid rgba(237, 237, 237, 1);
+    border-radius: 12px;
+    opacity: 0px;    
+    background: rgba(251, 251, 251, 1);
+}
+
+.details{
+    width: 95%;
+    padding-bottom: 10px;
+}
+
+.form-label{
+    width: 242px;
+    height: 21px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    font-family: Montserrat-Arabic;
+}
+
+.form-control{
+    height: 123px;
+    border-radius: 12px;
+    padding: 20px 16px;
+    background: rgba(255, 255, 255, 1);
+    font-size: 14px;
+    font-family: Montserrat-Arabic;
+    line-height: 21px;
+    font-weight: 400;
+    color: rgba(160, 160, 160, 1);
+    resize: none;
+    outline: none; 
+}
+
+textarea.form-control:focus {
+    outline: none; 
+    border-color: rgba(235, 235, 235, 1); 
+    box-shadow: none; 
+}
+
+.details span{
+    width: 253px;
+    height: 20px;
+    font-weight: 400;
+    font-family: Montserrat-Arabic;
+    font-size: 12px;
+    line-height: 19.2px;
+    color:  rgba(90, 90, 90, 1);
+
+}
+
+.Upload{
+    height: 86px;
+    background: rgba(255, 255, 255, 1);
+    border: 1px dashed rgba(191, 191, 191, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.Upload img{
+    width: 90.7px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.details .Upload span{
+    width: 158px;
+    height: 20px;
+    font-weight: 300;
+    font-family: Montserrat-Arabic;
+    font-size: 12px;
+    line-height: 19.2px;
+    text-align: center;
+}
+
+.master{
+    background: var(--Surface-color-light-grey, rgba(247, 247, 247, 1));
+    width: 100%;
+    height: 99.56px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.fail-done {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%;
+    height: 91.56px;
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--Surface-color-light-grey, rgba(247, 247, 247, 1));
+}
+
+.fail-download{
+    display: flex; 
+    justify-content: space-between; 
+}
+
+.text {
+    display: flex; 
+    align-items: center; 
+}
+
+.status {
+    margin-left: 15px; 
+}
+
+.status img {
+    width: 47.63px;
+    height: 46.02px;
+    cursor: pointer;
+}
+
+.delete img {
+    width: 24px; 
+    height: auto; 
+    cursor: pointer; 
+}
+
+.text p {
+    margin: 0; 
+    width: 87px;
+    height: 21px;
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Montserrat-Arabic;
+    line-height: 21px;
+}
+
+.text .a {
+    font-weight: 400;
+    font-family: Montserrat-Arabic;
+    left: 19.2px;
+    color: rgba(41, 45, 50, 1);
+    gap: 10px;
+    font-size: 12px;
+    margin-top: 5px;
+    line-height: 19.2px;
+}
+
+.a span{
+
+    font-weight: 500;
+    font-family: Montserrat-Arabic;
+    display: inline;
+    margin-right: 3px;
+    line-height: 19.2px;
+}
+
+.a img{
+    width: 19.71px;
+    height: 19.71px;
+}
+
+.delete{
+    background: rgba(255, 255, 255, 1);
+    border: 1px solid rgba(239, 239, 239, 1);
+    width: 48px;
+    height: 48px;
+    padding: 12px ;
+    gap: 10px;
+    border-radius:12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.delete img{
+    width: 24px;
+    height: 24px;
+}
+
+
+.clos img{
+    width: 25.5px;
+    height: 25.5px;
+    margin-bottom: 20.25px;
+    margin-right: 5.25px;
+    cursor: pointer;
+}
+
+.completion img{
+    width: 100%;
+}
+
+.buttons{
+    text-align: left;
+    margin: 10px 0;
+}
+
+.buttons .btn{
+    font-size: large;
+    background: var(--Button-Primary-Button-background-default, rgba(206, 167, 105, 1));
+    padding: 12px 24px;
+    width: 156px;
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: Montserrat-Arabic;
+    line-height: 26px;
+}
+
+.buttons .btn:hover{
+    background-color: rgb(190, 149, 82);
+}
+
+.buttons .btn-secondary img{
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+.buttons .btn-primary:hover{
+    background:  rgb(236, 223, 202);
+}
+
+.buttons .btn-primary{
+    background: var(--Button-Secondary-Button-background-default, rgba(250, 246, 240, 1));
+    color: rgba(206, 167, 105, 1);
+}
+
+.buttons .btn-primary:focus{
+    background: var(--Button-Secondary-Button-background-default, rgba(250, 246, 240, 1));
+    color: rgba(206, 167, 105, 1);
+}
+
+
+
+/* Media Queries */
+
+
+@media (max-width: 1024px) {
+    .contnd {
+        flex-wrap: nowrap;
+        display: flex;
+        justify-content: space-between;
+        height: auto;
+        width: 70%;
+    }
+
+    .item {
+        height: auto;
+        margin: 6px;
+    }
+
+}
+
+/*  */
+
+@media (max-width: 768px){
+    .background {
+        height: 250px; 
+    }
+
+    .background .container {
+        font-size: 32px; 
+        margin-top: 30px;
+    }
+
+    .contnd {
+        width: 70%;
+        height: auto;
+        top: 100px;
+    }
+
+    .item {
+        height: auto;
+        padding: 10px 10px;
+        padding-top: 20px;
+    }
+
+    .icon{
+        width: 70px;
+        height: 70px;
+    }
+    
+    .icon img{
+        width: 40px;
+        height: 40px;
+    }
+
+    .info p{
+        font-size: 10px;
+    }
+
+    .container{
+        width: 100%;
+        margin-top: 150px;
+    }
+
+    .Upload {
+        padding: 10px;
+        margin: auto;
+        width: 100%;
+    }
+
+
+    .buttons{
+        width: 100%;
+    }
+
+    .buttons .btn{
+        margin: 5px;
+    }
+}
+
+/* // */
+
+@media (max-width: 425px){
+
+    .background .container {
+        font-size: 25px; 
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .contnd {
+        top: 100px;
+        flex-direction: column;
+    }
+
+    .container {
+        width: 100%;
+        margin-top: 150px;
+    }
+
+    .icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .info{
+        margin-top: 0px;
+    }
+
+    .info h2 {
+        font-size: 15px;
+    }
+
+    .info p {
+        font-size: 10px;
+    }
+
+    .form-label {
+        font-size: 12px;
+    }
+
+    .form-control {
+        font-size: 12px;
+    }
+
+    .details span {
+        font-size: 10px;
+    }
+
+    .Upload img{
+        width: 80px;
+        height: 22px;
+    }
+
+    .details .Upload span{
+        font-size: 10px;
+    }
+
+    .delete{
+        width: 38px;
+        height: 38px;
+    }
+
+    .delete img{
+        width: 20px;
+    }
+
+    .text p{
+        font-size: 12px;
+    }
+
+    .a img{
+        width: 17px;
+    }
+
+    .clos img{
+        width: 20px;
+        height: 20px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+    
+    .buttons .btn{
+        width: 60%;
+    }
+    
+    .btn-primary {
+        order: 2;
+    }
+    .btn-secondary {
+        order: 1;
+    }
+
+
+}
+
+/*  */
+
+@media (max-width: 375px){
+
+    .background .container {
+        font-size: 22px; 
+        margin-top: 30px;
+    }
+
+    .contnd {
+        width: 70%;
+        top: 100px;
+        padding: 10px;
+    }
+
+    .info h2 {
+        font-size: 13px;
+    }
+
+    .info p {
+        font-size: 8px;
+    }
+
+    .status img {
+        width: 40.63px;
+        height: 39.02px;
+    }
+
+    .a img{
+        width: 14px;
+    }
+    
+    .text p {
+        width: 87px;
+        height: 21px;
+        font-size: 10px;
+    }
+    
+    .text span {
+        font-size: 8px;
+    }
+    
+    
+    .delete{
+        width: 35px;
+        height: 35px;
+        padding: 8px ;
+    }
+    
+    .clos img{
+        width: 16.5px;
+        height: 16.5px;
+    }
+
+}
+
+/*  */
+
+@media (max-width: 320px){
+
+    .contnd {
+        width: 70%;
+    }
+
+    .status{
+    margin-left: 7px; 
+        
+    }
+    
+    .delete img {
+        width: 18px; 
+        height: auto; 
+    }
+    
+    .text p {
+        width: 87px;
+        height: 21px;
+        font-size: 10px;
+    }
+    
+    .text span {
+        font-size: 8px;
+    }
+    
+    .a img{
+        width: 15px;
+    }
+    
+    .delete{
+        width: 30px;
+        height: 30px;
+        margin-left: -10px;
+    }
+
+    .clos{
+        width: 10px;
+        height: 10px;
+        margin-right: -90px;
+    }
+
+
+}
